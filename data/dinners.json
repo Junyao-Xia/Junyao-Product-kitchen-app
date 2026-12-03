@@ -1,6 +1,8 @@
 [
   {
     "id": "dinner-chicken-rice",
+    "photo": "/dinner-chicken-rice.webp",
+    "calorieEstimate": {"kcal": 410, "portion": "1 cup cooked rice, 100 g cooked chicken breast, and 1 tsp oil"},
     "name": "Chicken and rice",
     "minutes": 20,
     "ingredientNames": ["Chicken", "Rice"],
@@ -13,6 +15,8 @@
   },
   {
     "id": "dinner-egg-fried-rice",
+    "photo": "/dinner-egg-fried-rice.webp",
+    "calorieEstimate": {"kcal": 430, "portion": "1 cup cooked rice, 2 large eggs, ½ medium onion, and 1½ tsp oil"},
     "name": "Egg fried rice",
     "minutes": 20,
     "ingredientNames": ["Eggs", "Rice", "Onion"],
@@ -25,6 +29,8 @@
   },
   {
     "id": "dinner-chicken-tortilla",
+    "photo": "/dinner-chicken-tortilla.webp",
+    "calorieEstimate": {"kcal": 430, "portion": "2 small flour tortillas (100 kcal each), 100 g cooked chicken breast, ½ medium onion, and 1 tsp oil"},
     "name": "Chicken tortilla wrap",
     "minutes": 20,
     "ingredientNames": ["Chicken", "Tortillas", "Onion"],
@@ -38,6 +44,8 @@
   },
   {
     "id": "dinner-spinach-eggs",
+    "photo": "/dinner-spinach-eggs.webp",
+    "calorieEstimate": {"kcal": 200, "portion": "2 large eggs, 2 cups raw spinach, and 1 tsp oil"},
     "name": "Spinach and eggs",
     "minutes": 15,
     "ingredientNames": ["Spinach", "Eggs"],

@@ -15,6 +15,8 @@ export type SeedIngredient = {
 };
 
 export type Dinner = {
+  photo?: string;
+  calorieEstimate?: { kcal: number; portion: string };
   id: string;
   name: string;
   minutes: number;

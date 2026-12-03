@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Quick dinners from what you have",
+  title: "Fridge to Fork",
   description:
     "Track ingredients, use food soon, and pick a twenty-minute dinner after class.",
 };

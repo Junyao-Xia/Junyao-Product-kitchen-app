@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import { IngredientItem } from "@/components/IngredientItem";
 import { KitchenPanel } from "@/components/KitchenPanel";
@@ -201,7 +202,16 @@ export function KitchenApp({ seedIngredients, dinners }: KitchenAppProps) {
                       }
                     >
                       <CardHeader className="flex flex-row items-center justify-between gap-3 space-y-0 px-4 py-3">
-                        <div className="min-w-0">
+                        {dinner.photo && (
+                          <Image
+                            src={dinner.photo}
+                            alt=""
+                            width={72}
+                            height={64}
+                            className="h-16 w-[72px] shrink-0 rounded-md object-cover"
+                          />
+                        )}
+                        <div className="min-w-0 flex-1">
                           <CardTitle className="text-base font-semibold">
                             {dinner.name}
                           </CardTitle>
@@ -292,7 +302,28 @@ export function KitchenApp({ seedIngredients, dinners }: KitchenAppProps) {
               </h2>
               <p className="text-sm text-muted-foreground">
                 {selectedDinner.minutes} min
+                {selectedDinner.calorieEstimate &&
+                  ` · About ${selectedDinner.calorieEstimate.kcal} kcal per serving`}
               </p>
+              {selectedDinner.calorieEstimate && (
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Estimated serving includes {selectedDinner.calorieEstimate.portion}.
+                </p>
+              )}
+              {selectedDinner.photo && (
+                <figure className="mt-3">
+                  <Image
+                    src={selectedDinner.photo}
+                    alt={`Serving illustration of ${selectedDinner.name.toLowerCase()}`}
+                    width={512}
+                    height={512}
+                    className="aspect-[2/1] w-full rounded-lg object-cover"
+                  />
+                  <figcaption className="mt-2 text-sm text-muted-foreground">
+                    Serving illustration.
+                  </figcaption>
+                </figure>
+              )}
               <h3 className="mt-4 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
                 Ingredients
               </h3>
